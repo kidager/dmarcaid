@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/kidager/dmarcaid/compare/v1.0.3...v1.0.4) (2026-12-19)
+
+
+### Dependencies
+
+* bump actions/setup-go from 7.0.0 to 7.1.0 in the github-actions group ([#21](https://github.com/kidager/dmarcaid/issues/21)) ([4378830](https://github.com/kidager/dmarcaid/commit/4378830fd408b567a339a027dc050eae3d99a739))
+
 ## [1.0.3](https://github.com/kidager/dmarcaid/compare/v1.0.2...v1.0.3) (2026-10-12)
 
 
