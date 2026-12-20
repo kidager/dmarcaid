@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.5](https://github.com/kidager/dmarcaid/compare/v1.0.4...v1.0.5) (2026-12-20)
+
+
+### Dependencies
+
+* bump the go-dependencies group across 1 directory with 2 updates ([a2cfa2f](https://github.com/kidager/dmarcaid/commit/a2cfa2ffad6c7b76a4267cf9587d8c8df404f1ec))
+
+
+### Continuous Integration
+
+* **release:** Homebrew tap token from kidager-bot instead of a personal token ([9d3b3ee](https://github.com/kidager/dmarcaid/commit/9d3b3ee3d39362d95f7abbfc0693ec15b74b0fe2))
+
 ## [1.0.4](https://github.com/kidager/dmarcaid/compare/v1.0.3...v1.0.4) (2026-12-19)
 
 
