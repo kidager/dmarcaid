@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/kidager/dmarcaid/compare/v1.0.5...v1.0.6) (2026-12-25)
+
+
+### Continuous Integration
+
+* **dependabot:** monthly updates on the third Sunday ([d24a5af](https://github.com/kidager/dmarcaid/commit/d24a5af78e0abe0f33f8aa8c7ca5ed0168041838))
+
 ## [1.0.5](https://github.com/kidager/dmarcaid/compare/v1.0.4...v1.0.5) (2026-12-20)
 
 
